@@ -1,0 +1,10 @@
+{
+  "rpcUrl": "https://solana-mainnet.g.alchemy.com/v2/HesvIKuYIKAibI9Cmj4u3",
+  "usdcMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "mainWalletFile": "main.txt",
+  "sourceWalletsFile": "tuyul.txt",
+  "hdPath": "m/44'/501'/0'/0'",
+  "interactive": true,
+  "retryMaxAttempts": 10,
+  "retryBaseDelayMs": 1500
+}

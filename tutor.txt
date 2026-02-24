@@ -1,0 +1,28 @@
+TUTOR RUN BOT SOL DI TERMUX
+
+1) Install package dasar
+pkg update -y && pkg upgrade -y
+pkg install -y nodejs python git
+
+2) Install dependency
+npm install
+
+3) Siapkan file wallet
+- main.txt (wallet utama)
+- tuyul.txt (wallet sumber)
+
+4) Jalankan bot
+npm start
+
+5) Pilih menu di terminal
+1 = Cek saldo SOL + USDC
+2 = Cek saldo rent claim
+3 = Transfer USDC ke wallet utama
+4 = Transfer SOL ke wallet utama
+5 = Transfer ALL ke wallet utama
+6 = Claim rent SOL
+0 = Keluar
+
+Catatan:
+- Jika python tidak ada, bot tetap jalan (banner fallback teks).
+- Kalau mau output lebih bersih: npm run run
